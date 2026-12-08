@@ -26,7 +26,9 @@ export function VariantCard({ variant, onEdit, onDownload }: VariantCardProps) {
       {/* Header */}
       <div className={styles.header}>
         <img
-          src={`${DEMO_ASSETS_BASE_URL}/${getPlatformIconFilename(size.platform)}`}
+          src={`${DEMO_ASSETS_BASE_URL}/${getPlatformIconFilename(
+            size.platform
+          )}`}
           alt={size.label}
           className={styles.platformIcon}
         />
